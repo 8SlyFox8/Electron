@@ -1,0 +1,10 @@
+services:
+  electron:
+    container_name: electron
+    image: node:lts
+    working_dir: /var/www/html/app/electron/electron-app
+    ports:
+      - 8000:8000
+    volumes:
+      - ./:/var/www/html/app/electron
+    tty: true
